@@ -1,0 +1,709 @@
+[
+  {
+    "customer_id": 1,
+    "first_name": "Arjun",
+    "last_name": "Sharma",
+    "city": null,
+    "points": 1126
+  },
+  {
+    "customer_id": 2,
+    "first_name": "Neha",
+    "last_name": "Gupta",
+    "city": "delhi",
+    "points": 419
+  },
+  {
+    "customer_id": 3,
+    "first_name": "Arjun",
+    "last_name": "Sharma",
+    "city": "Jaipur",
+    "points": 1728
+  },
+  {
+    "customer_id": 4,
+    "first_name": "Aman",
+    "last_name": "Sharma",
+    "city": "Delhi",
+    "points": 895
+  },
+  {
+    "customer_id": 5,
+    "first_name": "Neha",
+    "last_name": "Sharma",
+    "city": "Jaipur",
+    "points": 814
+  },
+  {
+    "customer_id": 6,
+    "first_name": "Arjun",
+    "last_name": "Singh",
+    "city": "Mumbai",
+    "points": 1839
+  },
+  {
+    "customer_id": 7,
+    "first_name": "Isha",
+    "last_name": "Patel",
+    "city": "Delhi",
+    "points": 653
+  },
+  {
+    "customer_id": 8,
+    "first_name": "Arjun",
+    "last_name": "Singh",
+    "city": "Pune",
+    "points": 1138
+  },
+  {
+    "customer_id": 9,
+    "first_name": "Neha",
+    "last_name": "Gupta",
+    "city": "Pune",
+    "points": 418
+  },
+  {
+    "customer_id": 10,
+    "first_name": "Aman",
+    "last_name": "Singh",
+    "city": "Delhi",
+    "points": 1470
+  },
+  {
+    "customer_id": 11,
+    "first_name": "Priya",
+    "last_name": "Patel",
+    "city": "Delhi",
+    "points": 2988
+  },
+  {
+    "customer_id": 12,
+    "first_name": "Rohan",
+    "last_name": "Sharma",
+    "city": "Gurugram",
+    "points": 322
+  },
+  {
+    "customer_id": 13,
+    "first_name": "Isha",
+    "last_name": "Patel",
+    "city": "Jaipur",
+    "points": 1481
+  },
+  {
+    "customer_id": 14,
+    "first_name": "Isha",
+    "last_name": "Gupta",
+    "city": "Delhi",
+    "points": 187
+  },
+  {
+    "customer_id": 15,
+    "first_name": "Arjun",
+    "last_name": "Gupta",
+    "city": "Pune",
+    "points": 326
+  },
+  {
+    "customer_id": 16,
+    "first_name": "Neha",
+    "last_name": "Sharma",
+    "city": "Gurugram",
+    "points": 1138
+  },
+  {
+    "customer_id": 17,
+    "first_name": "Rohan",
+    "last_name": "Patel",
+    "city": "Mumbai",
+    "points": 1516
+  },
+  {
+    "customer_id": 18,
+    "first_name": "Priya",
+    "last_name": "Gupta",
+    "city": "Pune",
+    "points": 2874
+  },
+  {
+    "customer_id": 19,
+    "first_name": "Arjun",
+    "last_name": "Sharma",
+    "city": "Jaipur",
+    "points": 2600
+  },
+  {
+    "customer_id": 20,
+    "first_name": "Neha",
+    "last_name": "Gupta",
+    "city": "Mumbai",
+    "points": 1893
+  },
+  {
+    "customer_id": 21,
+    "first_name": "Rohan",
+    "last_name": "Patel",
+    "city": "Jaipur",
+    "points": 899
+  },
+  {
+    "customer_id": 22,
+    "first_name": "Arjun",
+    "last_name": "Patel",
+    "city": "Delhi",
+    "points": 938
+  },
+  {
+    "customer_id": 23,
+    "first_name": "Aman",
+    "last_name": "Patel",
+    "city": "Gurugram",
+    "points": 1096
+  },
+  {
+    "customer_id": 24,
+    "first_name": "Aman",
+    "last_name": "Gupta",
+    "city": "Jaipur",
+    "points": 2940
+  },
+  {
+    "customer_id": 25,
+    "first_name": "Priya",
+    "last_name": "Gupta",
+    "city": "Gurugram",
+    "points": 1620
+  },
+  {
+    "customer_id": 26,
+    "first_name": "Arjun",
+    "last_name": "Singh",
+    "city": "Mumbai",
+    "points": 1084
+  },
+  {
+    "customer_id": 27,
+    "first_name": "Neha",
+    "last_name": "Gupta",
+    "city": "Jaipur",
+    "points": 2207
+  },
+  {
+    "customer_id": 28,
+    "first_name": "Priya",
+    "last_name": "Singh",
+    "city": "Jaipur",
+    "points": 1635
+  },
+  {
+    "customer_id": 29,
+    "first_name": "Priya",
+    "last_name": "Gupta",
+    "city": "Mumbai",
+    "points": 2087
+  },
+  {
+    "customer_id": 30,
+    "first_name": "Rohan",
+    "last_name": "Sharma",
+    "city": "Delhi",
+    "points": 449
+  },
+  {
+    "customer_id": 31,
+    "first_name": "Neha",
+    "last_name": "Gupta",
+    "city": "Gurugram",
+    "points": 2442
+  },
+  {
+    "customer_id": 32,
+    "first_name": "Aman",
+    "last_name": "Singh",
+    "city": "Gurugram",
+    "points": 2440
+  },
+  {
+    "customer_id": 33,
+    "first_name": "Rohan",
+    "last_name": "Patel",
+    "city": "Jaipur",
+    "points": 47
+  },
+  {
+    "customer_id": 34,
+    "first_name": "Arjun",
+    "last_name": "Sharma",
+    "city": "Jaipur",
+    "points": 1092
+  },
+  {
+    "customer_id": 35,
+    "first_name": "Arjun",
+    "last_name": "Patel",
+    "city": "Delhi",
+    "points": 1202
+  },
+  {
+    "customer_id": 36,
+    "first_name": "Rohan",
+    "last_name": "Gupta",
+    "city": "Gurugram",
+    "points": 13
+  },
+  {
+    "customer_id": 37,
+    "first_name": "Arjun",
+    "last_name": "Patel",
+    "city": "Jaipur",
+    "points": 731
+  },
+  {
+    "customer_id": 38,
+    "first_name": "Isha",
+    "last_name": "Sharma",
+    "city": "Pune",
+    "points": 2617
+  },
+  {
+    "customer_id": 39,
+    "first_name": "Isha",
+    "last_name": "Gupta",
+    "city": "Mumbai",
+    "points": 1531
+  },
+  {
+    "customer_id": 40,
+    "first_name": "Neha",
+    "last_name": "Sharma",
+    "city": "Jaipur",
+    "points": 1327
+  },
+  {
+    "customer_id": 41,
+    "first_name": "Rohan",
+    "last_name": "Sharma",
+    "city": "Delhi",
+    "points": 1486
+  },
+  {
+    "customer_id": 42,
+    "first_name": "Priya",
+    "last_name": "Gupta",
+    "city": "Delhi",
+    "points": 986
+  },
+  {
+    "customer_id": 43,
+    "first_name": "Isha",
+    "last_name": "Sharma",
+    "city": "Delhi",
+    "points": 2997
+  },
+  {
+    "customer_id": 44,
+    "first_name": "Rohan",
+    "last_name": "Sharma",
+    "city": "Jaipur",
+    "points": 515
+  },
+  {
+    "customer_id": 45,
+    "first_name": "Neha",
+    "last_name": "Singh",
+    "city": "Jaipur",
+    "points": 676
+  },
+  {
+    "customer_id": 46,
+    "first_name": "Priya",
+    "last_name": "Singh",
+    "city": "Mumbai",
+    "points": 2208
+  },
+  {
+    "customer_id": 47,
+    "first_name": "Arjun",
+    "last_name": "Gupta",
+    "city": "Pune",
+    "points": 1634
+  },
+  {
+    "customer_id": 48,
+    "first_name": "Arjun",
+    "last_name": "Patel",
+    "city": "Gurugram",
+    "points": 2119
+  },
+  {
+    "customer_id": 49,
+    "first_name": "Rohan",
+    "last_name": "Sharma",
+    "city": "Mumbai",
+    "points": 920
+  },
+  {
+    "customer_id": 50,
+    "first_name": "Aman",
+    "last_name": "Patel",
+    "city": "Delhi",
+    "points": 2409
+  },
+  {
+    "customer_id": 51,
+    "first_name": "Isha",
+    "last_name": "Gupta",
+    "city": "Jaipur",
+    "points": 902
+  },
+  {
+    "customer_id": 52,
+    "first_name": "Aman",
+    "last_name": "Sharma",
+    "city": "Delhi",
+    "points": 937
+  },
+  {
+    "customer_id": 53,
+    "first_name": "Aman",
+    "last_name": "Sharma",
+    "city": "Pune",
+    "points": 290
+  },
+  {
+    "customer_id": 54,
+    "first_name": "Isha",
+    "last_name": "Gupta",
+    "city": "Pune",
+    "points": 2740
+  },
+  {
+    "customer_id": 55,
+    "first_name": "Rohan",
+    "last_name": "Gupta",
+    "city": "Jaipur",
+    "points": 541
+  },
+  {
+    "customer_id": 56,
+    "first_name": "Arjun",
+    "last_name": "Singh",
+    "city": "Mumbai",
+    "points": 1937
+  },
+  {
+    "customer_id": 57,
+    "first_name": "Rohan",
+    "last_name": "Gupta",
+    "city": "Delhi",
+    "points": 397
+  },
+  {
+    "customer_id": 58,
+    "first_name": "Arjun",
+    "last_name": "Singh",
+    "city": "Pune",
+    "points": 1734
+  },
+  {
+    "customer_id": 59,
+    "first_name": "Rohan",
+    "last_name": "Singh",
+    "city": "Delhi",
+    "points": 2758
+  },
+  {
+    "customer_id": 60,
+    "first_name": "Arjun",
+    "last_name": "Sharma",
+    "city": "Delhi",
+    "points": 1649
+  },
+  {
+    "customer_id": 61,
+    "first_name": "Arjun",
+    "last_name": "Patel",
+    "city": "Delhi",
+    "points": 1018
+  },
+  {
+    "customer_id": 62,
+    "first_name": "Neha",
+    "last_name": "Gupta",
+    "city": "Jaipur",
+    "points": 1837
+  },
+  {
+    "customer_id": 63,
+    "first_name": "Neha",
+    "last_name": "Singh",
+    "city": "Mumbai",
+    "points": 1140
+  },
+  {
+    "customer_id": 64,
+    "first_name": "Rohan",
+    "last_name": "Gupta",
+    "city": "Delhi",
+    "points": 1815
+  },
+  {
+    "customer_id": 65,
+    "first_name": "Isha",
+    "last_name": "Sharma",
+    "city": "Delhi",
+    "points": 2671
+  },
+  {
+    "customer_id": 66,
+    "first_name": "Isha",
+    "last_name": "Sharma",
+    "city": "Delhi",
+    "points": 968
+  },
+  {
+    "customer_id": 67,
+    "first_name": "Neha",
+    "last_name": "Singh",
+    "city": "Gurugram",
+    "points": 1971
+  },
+  {
+    "customer_id": 68,
+    "first_name": "Neha",
+    "last_name": "Singh",
+    "city": "Delhi",
+    "points": 674
+  },
+  {
+    "customer_id": 69,
+    "first_name": "Rohan",
+    "last_name": "Sharma",
+    "city": "Gurugram",
+    "points": 1086
+  },
+  {
+    "customer_id": 70,
+    "first_name": "Rohan",
+    "last_name": "Patel",
+    "city": "Gurugram",
+    "points": 2853
+  },
+  {
+    "customer_id": 71,
+    "first_name": "Arjun",
+    "last_name": "Singh",
+    "city": "Mumbai",
+    "points": 777
+  },
+  {
+    "customer_id": 72,
+    "first_name": "Priya",
+    "last_name": "Gupta",
+    "city": "Delhi",
+    "points": 2372
+  },
+  {
+    "customer_id": 73,
+    "first_name": "Arjun",
+    "last_name": "Sharma",
+    "city": "Pune",
+    "points": 234
+  },
+  {
+    "customer_id": 74,
+    "first_name": "Aman",
+    "last_name": "Singh",
+    "city": "Jaipur",
+    "points": 2175
+  },
+  {
+    "customer_id": 75,
+    "first_name": "Neha",
+    "last_name": "Sharma",
+    "city": "Jaipur",
+    "points": 328
+  },
+  {
+    "customer_id": 76,
+    "first_name": "Neha",
+    "last_name": "Sharma",
+    "city": "Jaipur",
+    "points": 278
+  },
+  {
+    "customer_id": 77,
+    "first_name": "Arjun",
+    "last_name": "Gupta",
+    "city": "Gurugram",
+    "points": 491
+  },
+  {
+    "customer_id": 78,
+    "first_name": "Isha",
+    "last_name": "Gupta",
+    "city": "Jaipur",
+    "points": 2435
+  },
+  {
+    "customer_id": 79,
+    "first_name": "Aman",
+    "last_name": "Sharma",
+    "city": "Gurugram",
+    "points": 2692
+  },
+  {
+    "customer_id": 80,
+    "first_name": "Isha",
+    "last_name": "Patel",
+    "city": "Pune",
+    "points": 836
+  },
+  {
+    "customer_id": 81,
+    "first_name": "Arjun",
+    "last_name": "Patel",
+    "city": "Mumbai",
+    "points": 1087
+  },
+  {
+    "customer_id": 82,
+    "first_name": "Rohan",
+    "last_name": "Gupta",
+    "city": "Pune",
+    "points": 1872
+  },
+  {
+    "customer_id": 83,
+    "first_name": "Priya",
+    "last_name": "Sharma",
+    "city": "Delhi",
+    "points": 1877
+  },
+  {
+    "customer_id": 84,
+    "first_name": "Isha",
+    "last_name": "Sharma",
+    "city": "Delhi",
+    "points": 2202
+  },
+  {
+    "customer_id": 85,
+    "first_name": "Neha",
+    "last_name": "Patel",
+    "city": "Mumbai",
+    "points": 1429
+  },
+  {
+    "customer_id": 86,
+    "first_name": "Aman",
+    "last_name": "Gupta",
+    "city": "Pune",
+    "points": 1167
+  },
+  {
+    "customer_id": 87,
+    "first_name": "Neha",
+    "last_name": "Singh",
+    "city": "Jaipur",
+    "points": 2881
+  },
+  {
+    "customer_id": 88,
+    "first_name": "Priya",
+    "last_name": "Sharma",
+    "city": "Jaipur",
+    "points": 1226
+  },
+  {
+    "customer_id": 89,
+    "first_name": "Arjun",
+    "last_name": "Sharma",
+    "city": "Mumbai",
+    "points": 1083
+  },
+  {
+    "customer_id": 90,
+    "first_name": "Aman",
+    "last_name": "Sharma",
+    "city": "Jaipur",
+    "points": 636
+  },
+  {
+    "customer_id": 91,
+    "first_name": "Priya",
+    "last_name": "Patel",
+    "city": "Jaipur",
+    "points": 862
+  },
+  {
+    "customer_id": 92,
+    "first_name": "Arjun",
+    "last_name": "Patel",
+    "city": "Mumbai",
+    "points": 2815
+  },
+  {
+    "customer_id": 93,
+    "first_name": "Arjun",
+    "last_name": "Patel",
+    "city": "Jaipur",
+    "points": 2001
+  },
+  {
+    "customer_id": 94,
+    "first_name": "Priya",
+    "last_name": "Sharma",
+    "city": "Delhi",
+    "points": 2598
+  },
+  {
+    "customer_id": 95,
+    "first_name": "Rohan",
+    "last_name": "Patel",
+    "city": "Delhi",
+    "points": 14
+  },
+  {
+    "customer_id": 96,
+    "first_name": "Priya",
+    "last_name": "Gupta",
+    "city": "Pune",
+    "points": 661
+  },
+  {
+    "customer_id": 97,
+    "first_name": "Arjun",
+    "last_name": "Singh",
+    "city": "Jaipur",
+    "points": 2890
+  },
+  {
+    "customer_id": 98,
+    "first_name": "Rohan",
+    "last_name": "Sharma",
+    "city": "Delhi",
+    "points": 308
+  },
+  {
+    "customer_id": 99,
+    "first_name": "Arjun",
+    "last_name": "Gupta",
+    "city": "Jaipur",
+    "points": 147
+  },
+  {
+    "customer_id": 100,
+    "first_name": "Priya",
+    "last_name": "Gupta",
+    "city": "Gurugram",
+    "points": 522
+  },
+  {
+    "customer_id": 3,
+    "first_name": "Arjun",
+    "last_name": "Sharma",
+    "city": "Jaipur",
+    "points": 1728
+  }
+]

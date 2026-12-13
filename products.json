@@ -1,0 +1,352 @@
+[
+  {
+    "product_id": 1,
+    "name": "Rice Variant 1",
+    "category": "Grocery",
+    "quantity_in_stock": 20,
+    "unit_price": "830"
+  },
+  {
+    "product_id": 2,
+    "name": "Detergent Variant 1",
+    "category": "Household",
+    "quantity_in_stock": 103,
+    "unit_price": 150
+  },
+  {
+    "product_id": 3,
+    "name": "Soap Variant 1",
+    "category": "Personal Care",
+    "quantity_in_stock": 101,
+    "unit_price": 580
+  },
+  {
+    "product_id": 4,
+    "name": "Notebook Variant 1",
+    "category": "Stationery",
+    "quantity_in_stock": 184,
+    "unit_price": 680
+  },
+  {
+    "product_id": 5,
+    "name": "USB Cable Variant 1",
+    "category": "Electronics",
+    "quantity_in_stock": 180,
+    "unit_price": 310
+  },
+  {
+    "product_id": 6,
+    "name": "Rice Variant 2",
+    "category": "Grocery",
+    "quantity_in_stock": 100,
+    "unit_price": 1480
+  },
+  {
+    "product_id": 7,
+    "name": "Detergent Variant 2",
+    "category": "Household",
+    "quantity_in_stock": 114,
+    "unit_price": 1630
+  },
+  {
+    "product_id": 8,
+    "name": "Soap Variant 2",
+    "category": "Personal Care",
+    "quantity_in_stock": 49,
+    "unit_price": 650
+  },
+  {
+    "product_id": 9,
+    "name": "Notebook Variant 2",
+    "category": "Stationery",
+    "quantity_in_stock": 51,
+    "unit_price": 500
+  },
+  {
+    "product_id": 10,
+    "name": "USB Cable Variant 2",
+    "category": "Electronics",
+    "quantity_in_stock": 115,
+    "unit_price": 110
+  },
+  {
+    "product_id": 11,
+    "name": "Rice Variant 3",
+    "category": "Grocery",
+    "quantity_in_stock": 55,
+    "unit_price": 1930
+  },
+  {
+    "product_id": 12,
+    "name": "Detergent Variant 3",
+    "category": "Household",
+    "quantity_in_stock": 95,
+    "unit_price": 1100
+  },
+  {
+    "product_id": 13,
+    "name": "Soap Variant 3",
+    "category": "Personal Care",
+    "quantity_in_stock": 181,
+    "unit_price": 1930
+  },
+  {
+    "product_id": 14,
+    "name": "Notebook Variant 3",
+    "category": "Stationery",
+    "quantity_in_stock": 73,
+    "unit_price": 730
+  },
+  {
+    "product_id": 15,
+    "name": "USB Cable Variant 3",
+    "category": "Electronics",
+    "quantity_in_stock": 50,
+    "unit_price": 1840
+  },
+  {
+    "product_id": 16,
+    "name": "Rice Variant 4",
+    "category": "Grocery",
+    "quantity_in_stock": 37,
+    "unit_price": 1020
+  },
+  {
+    "product_id": 17,
+    "name": "Detergent Variant 4",
+    "category": "Household",
+    "quantity_in_stock": 19,
+    "unit_price": 1250
+  },
+  {
+    "product_id": 18,
+    "name": "Soap Variant 4",
+    "category": "Personal Care",
+    "quantity_in_stock": 66,
+    "unit_price": 560
+  },
+  {
+    "product_id": 19,
+    "name": "Notebook Variant 4",
+    "category": "Stationery",
+    "quantity_in_stock": 127,
+    "unit_price": 940
+  },
+  {
+    "product_id": 20,
+    "name": "USB Cable Variant 4",
+    "category": "Electronics",
+    "quantity_in_stock": 88,
+    "unit_price": 630
+  },
+  {
+    "product_id": 21,
+    "name": "Rice Variant 5",
+    "category": "Grocery",
+    "quantity_in_stock": 67,
+    "unit_price": 110
+  },
+  {
+    "product_id": 22,
+    "name": "Detergent Variant 5",
+    "category": "Household",
+    "quantity_in_stock": 178,
+    "unit_price": 540
+  },
+  {
+    "product_id": 23,
+    "name": "Soap Variant 5",
+    "category": "Personal Care",
+    "quantity_in_stock": 112,
+    "unit_price": 890
+  },
+  {
+    "product_id": 24,
+    "name": "Notebook Variant 5",
+    "category": "Stationery",
+    "quantity_in_stock": 81,
+    "unit_price": 220
+  },
+  {
+    "product_id": 25,
+    "name": "USB Cable Variant 5",
+    "category": "Electronics",
+    "quantity_in_stock": 81,
+    "unit_price": 940
+  },
+  {
+    "product_id": 26,
+    "name": "Rice Variant 6",
+    "category": "Grocery",
+    "quantity_in_stock": 174,
+    "unit_price": 1350
+  },
+  {
+    "product_id": 27,
+    "name": "Detergent Variant 6",
+    "category": "Household",
+    "quantity_in_stock": 112,
+    "unit_price": 1780
+  },
+  {
+    "product_id": 28,
+    "name": "Soap Variant 6",
+    "category": "Personal Care",
+    "quantity_in_stock": 147,
+    "unit_price": 890
+  },
+  {
+    "product_id": 29,
+    "name": "Notebook Variant 6",
+    "category": "Stationery",
+    "quantity_in_stock": 17,
+    "unit_price": 340
+  },
+  {
+    "product_id": 30,
+    "name": "USB Cable Variant 6",
+    "category": "Electronics",
+    "quantity_in_stock": 76,
+    "unit_price": 500
+  },
+  {
+    "product_id": 31,
+    "name": "Rice Variant 7",
+    "category": "Grocery",
+    "quantity_in_stock": 158,
+    "unit_price": 720
+  },
+  {
+    "product_id": 32,
+    "name": "Detergent Variant 7",
+    "category": "Household",
+    "quantity_in_stock": 19,
+    "unit_price": 320
+  },
+  {
+    "product_id": 33,
+    "name": "Soap Variant 7",
+    "category": "Personal Care",
+    "quantity_in_stock": 162,
+    "unit_price": 1160
+  },
+  {
+    "product_id": 34,
+    "name": "Notebook Variant 7",
+    "category": "Stationery",
+    "quantity_in_stock": 98,
+    "unit_price": 1910
+  },
+  {
+    "product_id": 35,
+    "name": "USB Cable Variant 7",
+    "category": "Electronics",
+    "quantity_in_stock": 90,
+    "unit_price": 1160
+  },
+  {
+    "product_id": 36,
+    "name": "Rice Variant 8",
+    "category": "Grocery",
+    "quantity_in_stock": 165,
+    "unit_price": 1350
+  },
+  {
+    "product_id": 37,
+    "name": "Detergent Variant 8",
+    "category": "Household",
+    "quantity_in_stock": 39,
+    "unit_price": 1030
+  },
+  {
+    "product_id": 38,
+    "name": "Soap Variant 8",
+    "category": "Personal Care",
+    "quantity_in_stock": 157,
+    "unit_price": 530
+  },
+  {
+    "product_id": 39,
+    "name": "Notebook Variant 8",
+    "category": "Stationery",
+    "quantity_in_stock": 75,
+    "unit_price": 160
+  },
+  {
+    "product_id": 40,
+    "name": "USB Cable Variant 8",
+    "category": "Electronics",
+    "quantity_in_stock": 191,
+    "unit_price": 1160
+  },
+  {
+    "product_id": 41,
+    "name": "Rice Variant 9",
+    "category": "Grocery",
+    "quantity_in_stock": 10,
+    "unit_price": 1380
+  },
+  {
+    "product_id": 42,
+    "name": "Detergent Variant 9",
+    "category": "Household",
+    "quantity_in_stock": 147,
+    "unit_price": 1800
+  },
+  {
+    "product_id": 43,
+    "name": "Soap Variant 9",
+    "category": "Personal Care",
+    "quantity_in_stock": 194,
+    "unit_price": 1940
+  },
+  {
+    "product_id": 44,
+    "name": "Notebook Variant 9",
+    "category": "Stationery",
+    "quantity_in_stock": 198,
+    "unit_price": 1760
+  },
+  {
+    "product_id": 45,
+    "name": "USB Cable Variant 9",
+    "category": "Electronics",
+    "quantity_in_stock": 60,
+    "unit_price": 980
+  },
+  {
+    "product_id": 46,
+    "name": "Rice Variant 10",
+    "category": "Grocery",
+    "quantity_in_stock": 120,
+    "unit_price": 220
+  },
+  {
+    "product_id": 47,
+    "name": "Detergent Variant 10",
+    "category": "Household",
+    "quantity_in_stock": 180,
+    "unit_price": 890
+  },
+  {
+    "product_id": 48,
+    "name": "Soap Variant 10",
+    "category": "Personal Care",
+    "quantity_in_stock": 169,
+    "unit_price": 850
+  },
+  {
+    "product_id": 49,
+    "name": "Notebook Variant 10",
+    "category": "Stationery",
+    "quantity_in_stock": 179,
+    "unit_price": 360
+  },
+  {
+    "product_id": 50,
+    "name": "USB Cable Variant 10",
+    "category": "Electronics",
+    "quantity_in_stock": 194,
+    "unit_price": 810
+  }
+]
